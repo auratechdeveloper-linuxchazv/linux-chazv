@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linux-ChazV — Download ChazV Linux ISO Install (64-bit)</title>
+  <meta name="description" content="Official download for Linux-ChazV ISO install. A fast, safe, Windows-style Xfce Linux distribution with built-in beginner protection and 2 GB RAM support." />
+  <meta name="keywords" content="ChazV linux iso install, Linux-ChazV download, ChazV OS, lightweight Linux distro, Devuan Xfce" />
+  <style>
+    :root {
+      --bg: #0f141c;
+      --surface: #171e29;
+      --surface-hover: #1e2736;
+      --border: #2a3547;
+      --text: #eef2f7;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --success: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #182638 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.25rem; }
+    .logo-badge {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: #26292e; border: 2px solid #9aa1ad;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.72rem; font-weight: 800; color: #f2f4f8;
+    }
+    .nav-links { display: flex; gap: 24px; font-size: 0.95rem; }
+    .nav-links a { color: var(--muted); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { text-align: center; padding: 80px 0 64px; }
+    .pill {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 20px;
+    }
+    .hero h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 18px; }
+    .hero p { max-width: 650px; margin: 0 auto 34px; color: var(--muted); font-size: 1.15rem; }
+    .cta-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-bottom: 24px; }
+    .btn {
+      padding: 14px 28px; border-radius: 10px; font-weight: 700; font-size: 1rem;
+      display: inline-flex; align-items: center; gap: 10px; cursor: pointer; transition: all 0.2s; border: none;
+    }
+    .btn-primary { background: var(--accent); color: #08111e; }
+    .btn-primary:hover { background: #7dd3fc; transform: translateY(-1px); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: var(--surface-hover); }
+    .meta-note { font-size: 0.85rem; color: var(--muted); }
+    .sha-box {
+      max-width: 680px; margin: 18px auto 0; padding: 10px 14px;
+      background: #0b0f15; border: 1px solid var(--border); border-radius: 8px;
+      font-family: monospace; font-size: 0.82rem; color: var(--muted);
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .sha-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .copy-btn {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 6px; font-size: 0.78rem; cursor: pointer;
+    }
+    section { padding: 56px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.9rem; margin-bottom: 12px; text-align: center; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 600px; margin: 0 auto 40px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 24px; transition: border-color 0.2s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--text); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .tag {
+      display: inline-block; font-size: 0.75rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 6px; background: rgba(52, 211, 153, 0.14); color: var(--success); margin-bottom: 10px;
+    }
+    .tag-soon { background: rgba(154, 167, 189, 0.15); color: var(--muted); }
+    .specs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+    ul.clean-list { list-style: none; margin-top: 12px; }
+    ul.clean-list li { padding: 8px 0; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.95rem; }
+    ul.clean-list li strong { color: var(--text); }
+    footer {
+      text-align: center; padding: 36px 0; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <div class="logo-badge">ChazV</div>
+        <span>Linux-ChazV</span>
+      </div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#editions">Editions</a>
+        <a href="#install">Install Guide</a>
+        <a href="#download">Download</a>
+      </div>
+    </nav>
+
+    <header class="hero" id="download">
+      <div class="pill">Release 1.0 • Xfce Flagship Edition • 64-bit (amd64)</div>
+      <h1>Fast, Familiar &amp; Built for Everyday Simplicity.</h1>
+      <p>
+        Linux-ChazV pairs a clean Windows-style desktop, built-in beginner protection, and a 1-click Software Store on a lightweight foundation that runs smoothly even on 2 GB of RAM.
+      </p>
+      <div class="cta-group">
+        <a style="background:#38bdf8;color:#08111e !important;text-decoration:none;padding:14px 28px;border-radius:10px;font-weight:800;display:inline-block;" href="#YOUR-ISO-DOWNLOAD-LINK">
+          Download Linux-ChazV 1.0 ISO (2.03 GiB)
+        </a>
+        <a style="background:#171e29;color:#eef2f7;border:1px solid #38bdf8;padding:14px 28px;border-radius:10px;font-weight:700;display:inline-block;" href="#YOUR-WALLPAPER-ZIP-LINK">
+          Download Wallpaper Pack (.zip)
+        </a>
+      </div>
+      <div class="meta-note">Based on Devuan Excalibur (systemd-free) • Includes Live Session &amp; 1-Click Installer</div>
+      <div class="sha-box">
+        <span class="sha-text" id="sha-value">SHA256: Paste your SHA256SUMS.txt hash here</span>
+        <button class="copy-btn" onclick="copySha()">Copy SHA256</button>
+      </div>
+    </header>
+
+    <section id="features">
+      <h2>Why Choose Linux-ChazV?</h2>
+      <p class="section-sub">Designed so newcomers feel right at home on day one while staying lightweight and fast on older hardware.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Familiar Windows-Style Layout</h3>
+          <p>Jump straight in with a full-width bottom taskbar, searchable ChazV Start Menu, pinned apps, and a clickable multi-user login screen.</p>
+        </div>
+        <div class="card">
+          <h3>Built-In System Safety Shield</h3>
+          <p>Accidental destructive root-wipe commands like <code>sudo rm -rf /*</code> are automatically blocked to protect beginners from wiping their OS.</p>
+        </div>
+        <div class="card">
+          <h3>1-Click Software Store</h3>
+          <p>Browse and install thousands of apps visually through the integrated GNOME Software center with Flathub support—no complex package managers needed.</p>
+        </div>
+        <div class="card">
+          <h3>Runs Smoothly on 2 GB RAM</h3>
+          <p>Powered by a lean Xfce desktop without systemd overhead, keeping memory usage low and responsiveness snappy on both new and older laptops.</p>
+        </div>
+        <div class="card">
+          <h3>Live-First, Welcome-Second</h3>
+          <p>Boot the USB straight to a clean desktop with an <strong>Install ChazV</strong> shortcut, and greet your installed system with the <strong>Welcome Hub</strong> on first boot.</p>
+        </div>
+        <div class="card">
+          <h3>Custom Nordic Mist Aesthetic</h3>
+          <p>Styled end-to-end with Arc-Dark, Papirus icons, a pure-black rising-bubbles &amp; glitch boot splash, and an exclusive collection of ChazV landscape wallpapers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions">
+      <h2>Editions</h2>
+      <p class="section-sub">Start with the ultra-light Xfce Flagship today, with Cinnamon and MATE editions on the roadmap.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag">Available Now</span>
+          <h3>Linux-ChazV Xfce Edition</h3>
+          <p>Our flagship release—lightweight, fast on 2 GB RAM, and styled with a modern Windows-like taskbar.</p>
+        </div>
+        <div class="card">
+          <span class="tag tag-soon">Coming Soon</span>
+          <h3>Linux-ChazV Cinnamon Edition</h3>
+          <p>Rich desktop animations, desklets, and Cinnamon extensions for modern PCs with 4 GB+ RAM.</p>
+        </div>
+        <div class="card">
+          <span class="tag tag-soon">Coming Soon</span>
+          <h3>Linux-ChazV MATE Edition</h3>
+          <p>Classic dual-panel productivity with MATE applets and low resource overhead.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <h2>System Requirements &amp; Quick Start</h2>
+      <div class="specs-grid">
+        <div class="card">
+          <h3>Minimum &amp; Recommended Specs</h3>
+          <ul class="clean-list">
+            <li><strong>Processor:</strong> 64-bit (x86_64) dual-core CPU</li>
+            <li><strong>Memory (RAM):</strong> 2 GB minimum (4 GB recommended)</li>
+            <li><strong>Storage:</strong> 20 GB available disk space</li>
+            <li><strong>Boot Media:</strong> 4 GB+ USB flash drive</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>How to Install in 3 Steps</h3>
+          <ul class="clean-list">
+            <li><strong>1. Flash the ISO:</strong> Write <code>Linux-ChazV-1.0-amd64.iso</code> to a USB drive using Ventoy, Rufus, or BalenaEtcher.</li>
+
