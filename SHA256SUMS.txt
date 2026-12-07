@@ -1,1 +1,0 @@
-Generate SHA256SUMS.txt from your ISO
