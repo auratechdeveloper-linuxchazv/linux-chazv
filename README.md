@@ -1,0 +1,1 @@
+linux-chazV has been created for new users to Linux. Welcome to Linux! If you want to test it go to our sourceforge page by finding in your browser: Linux-chazV installation! Have a wonderful time exploring chazV
